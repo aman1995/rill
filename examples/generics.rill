@@ -1,0 +1,20 @@
+fn add<T: Add>(left: T, right: T) -> T {
+    left + right
+}
+
+fn twice<T: Add>(value: T) -> T {
+    add(value, value)
+}
+
+fn show<T: Display>(value: T) {
+    print(value);
+}
+
+fn same<T: Eq>(left: T, right: T) -> bool {
+    left == right
+}
+
+fn main() {
+    show(twice(21));
+    show(same("rill", "rill"));
+}

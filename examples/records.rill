@@ -1,0 +1,15 @@
+struct Point {
+    x: i64,
+    y: i64,
+}
+
+fn move_right(point: Point) -> Point {
+    Point { x: point.x + 1, y: point.y }
+}
+
+fn main() {
+    let mut point = move_right(Point { x: 3, y: 4 });
+    point.y = point.y + 1;
+    print(point.x);
+    print(point.y);
+}

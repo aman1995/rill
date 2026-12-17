@@ -1,0 +1,13 @@
+fn identity<T>(value: T) -> T {
+    value
+}
+
+fn choose<T>(condition: bool, first: T, second: T) -> T {
+    if condition { first } else { second }
+}
+
+fn main() {
+    print(identity(42));
+    print(identity(true));
+    print(choose(false, 10, 20));
+}
