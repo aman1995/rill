@@ -34,4 +34,6 @@ cargo clippy --workspace --all-targets -- -D warnings
 cargo test --workspace --locked
 ```
 
-Rill is available under either the [MIT](LICENSE-MIT) or [Apache 2.0](LICENSE-APACHE) license.
+## License
+
+You may use Rill under either the [MIT License](LICENSE) or the [Apache License, Version 2.0](LICENSE-APACHE), at your option. Both are permissive open-source licenses. Cargo records this choice as `MIT OR Apache-2.0`.
